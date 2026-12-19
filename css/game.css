@@ -85,7 +85,7 @@ body {
   overflow: hidden;
 }
 #pet {
-  width: min(72vw, 320px); height: auto; max-height: 42vh;
+  width: min(80vw, 380px); height: auto; max-height: 54vh;
   touch-action: manipulation; cursor: pointer;
   filter: drop-shadow(0 6px 14px color-mix(in srgb, var(--magenta) 32%, transparent)) drop-shadow(0 0 10px color-mix(in srgb, var(--cyan) 22%, transparent));
 }
